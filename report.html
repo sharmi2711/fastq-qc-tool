@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FASTQ Quality Report</title>
+    <style>
+        body {font-family: Arial, sans-serif;margin: 40px;background-color: #f4f4f4;}
+        h1 { color: #2c3e50;
+             text-align: center;}
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px gray;}
+        table {
+            border-collapse: collapse;
+            width: 60%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<h1>FASTQ Quality Analysis Report</h1>
+<div class="card">
+<h2>Summary Statistics</h2>
+<table>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+<tr><td>Total Reads</td><td>5</td></tr>
+<tr><td>Poor Quality Reads</td><td>0</td></tr>
+<tr><td>Minimum Length</td><td>12</td></tr>
+<tr><td>Maximum Length</td><td>16</td></tr>
+<tr><td>Average GC%</td><td>50.00</td></tr>
+<tr><td>Overall Quality</td><td>39.60</td></tr>
+<tr><td>FASTQ Health Score</td><td>99.40 / 100</td></tr>
+<tr><td>QC Status</td><td>PASS</td></tr>
+</table>
+<h2>Recommendation</h2><p>Your FASTQ file is of high quality. No major issues detected.</p>
+<h2>Poor Quality Reads</h2>
+<table>
+<tr>
+<th>Read ID</th>
+<th>Length</th>
+<th>Quality</th>
+<th>GC %</th>
+</tr>
+
+    <tr>
+        <td colspan='4'>
+        No poor quality reads detected
+        </td>
+    </tr>
+    
+</table>
+</div>
+<div class="card">
+<h2>Per Base Quality Plot</h2>
+<img src="per_base_quality.png" alt="Per Base Quality Plot" style="width:100%;height:auto;">
+</div>
+<div class="card">
+<h2>Quality Score Distribution</h2>
+<img src="quality_score_distribution.png" alt="Quality Score Distribution" style="width:100%;height:auto;">
+</div>
+<div class="card">
+<h2>Read Length Distribution</h2>
+<img src="read_length_distribution.png" alt="Read Length Distribution" style="width:100%;height:auto;">
+</div>
+</body>
+</html>
